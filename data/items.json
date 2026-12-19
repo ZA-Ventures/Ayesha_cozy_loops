@@ -1,0 +1,10 @@
+[
+  {"name":"Daisy Tote","category":"Bags","price":2200,"image":"images/daisy-tote.webp"},
+  {"name":"Berry Shoulder Bag","category":"Bags","price":2600,"image":"images/berry-shoulder-bag.jpg"},
+  {"name":"Cloud Scrunchie","category":"Hair","price":250,"image":"images/cloud-scrunchie.webp"},
+  {"name":"Tulip Hair Clip","category":"Hair","price":300,"image":"images/tulip-hair-clip.jpg"},
+  {"name":"Bunny Keychain","category":"Keychains","price":450,"image":"images/bunny-keychain.jpg"},
+  {"name":"Heart Keychain","category":"Keychains","price":350,"image":"images/heart-keychain.webp"},
+  {"name":"Sunflower Coaster","category":"Home","price":400,"image":"images/sunflower-coaster.jpg"},
+  {"name":"Leaf Coaster Set","category":"Home","price":900,"image":"images/leaf-coaster-set.jpg"}
+]
